@@ -1,0 +1,373 @@
+{
+  "restaurant": {
+    "name": "NOVA BURGER",
+    "phone": "01014009981",
+    "currency": "EGP",
+    "isAvailable": true,
+    "address": "",
+    "hours": "",
+    "deliveryNote": "رسوم التوصيل بتتحدد حسب المنطقة."
+  },
+  "categories": [
+    {
+      "id": "cat-best-sellers",
+      "name": "الأكثر مبيعاً",
+      "displayOrder": 1,
+      "isActive": true,
+      "image": "/menu/best-sellers.jpg"
+    },
+    {
+      "id": "cat-smash-burgers",
+      "name": "سماش برجر",
+      "displayOrder": 2,
+      "isActive": true,
+      "image": "/menu/smash-burgers.jpg"
+    },
+    {
+      "id": "cat-chicken-sandwiches",
+      "name": "ساندوتشات الفراخ",
+      "displayOrder": 3,
+      "isActive": true,
+      "image": "/menu/chicken-sandwiches.jpg"
+    },
+    {
+      "id": "cat-boxes-meals",
+      "name": "بوكسات ووجبات",
+      "displayOrder": 4,
+      "isActive": true,
+      "image": "/menu/boxes-combo-meals.jpg"
+    },
+    {
+      "id": "cat-loaded-fries",
+      "name": "لودد فرايز",
+      "displayOrder": 5,
+      "isActive": true,
+      "image": "/menu/loaded-fries-sides.jpg"
+    },
+    {
+      "id": "cat-extras-sides",
+      "name": "إضافات وجانبية",
+      "displayOrder": 6,
+      "isActive": true,
+      "image": "/menu/loaded-fries-sides.jpg"
+    },
+    {
+      "id": "cat-drinks",
+      "name": "المشروبات",
+      "displayOrder": 7,
+      "isActive": true,
+      "image": "/menu/beverages.jpg"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-double-smash-best",
+      "categoryId": "cat-best-sellers",
+      "name": "دبل سماش برجر",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - قطعتين سماش برجر - شيدر - مخلل - خس - بصل",
+      "price": 140,
+      "isAvailable": true,
+      "image": "/menu/best-sellers.jpg"
+    },
+    {
+      "id": "item-mix-nova-best",
+      "categoryId": "cat-best-sellers",
+      "name": "ميكس نوفا",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - قطعة سماش برجر - قطعة فرايد تشكن - شيدر - مخلل - خس",
+      "price": 160,
+      "isAvailable": true,
+      "image": "/menu/images-8.jpg"
+    },
+    {
+      "id": "item-chicken-double-best",
+      "categoryId": "cat-best-sellers",
+      "name": "تشيكن دبل ساندوتش",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - دبل قطع فرايد تشكن - شيدر - مخلل - خس",
+      "price": 150,
+      "isAvailable": true,
+      "image": "/menu/images-13.jpg"
+    },
+    {
+      "id": "item-crispy-box-best",
+      "categoryId": "cat-best-sellers",
+      "name": "نوفا كريسبي بوكس",
+      "description": "٣ قطع كريسبي ستريبس (فريش) - فرايز - علبة كولسلو - صوص نوفا السري - خيار مخلل - عيش",
+      "price": 220,
+      "isAvailable": true,
+      "image": "/menu/boxes-combo-meals.jpg"
+    },
+    {
+      "id": "item-mega-meal-best",
+      "categoryId": "cat-best-sellers",
+      "name": "الوجبة الميجا",
+      "description": "٤ قطع كريسبي ستريبس (فريش) - فرايز كبير - علبة كولسلو - صوص نوفا السري - صوص إضافي - خيار مخلل - عيش",
+      "price": 260,
+      "isAvailable": true,
+      "image": "/menu/images-10.jpg"
+    },
+    {
+      "id": "item-single-smash",
+      "categoryId": "cat-smash-burgers",
+      "name": "سنجل سماش",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - قطعة سماش برجر - شيدر - مخلل - خس - بصل",
+      "price": 110,
+      "isAvailable": true,
+      "image": "/menu/images-1.jpg"
+    },
+    {
+      "id": "item-double-smash",
+      "categoryId": "cat-smash-burgers",
+      "name": "دبل سماش",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - قطعتين سماش برجر - شيدر - مخلل - خس - بصل",
+      "price": 140,
+      "isAvailable": true,
+      "image": "/menu/smash-burgers.jpg"
+    },
+    {
+      "id": "item-triple-smash",
+      "categoryId": "cat-smash-burgers",
+      "name": "تريبل سماش",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - ٣ قطع سماش برجر - شيدر - مخلل - خس - بصل",
+      "price": 170,
+      "isAvailable": true,
+      "image": "/menu/images-11.jpg"
+    },
+    {
+      "id": "item-quattro-smash",
+      "categoryId": "cat-smash-burgers",
+      "name": "كواترو سماش",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - ٤ قطع سماش برجر - شيدر - مخلل - خس - بصل",
+      "price": 200,
+      "isAvailable": true,
+      "image": "/menu/images-16.jpg"
+    },
+    {
+      "id": "item-chicken-single",
+      "categoryId": "cat-chicken-sandwiches",
+      "name": "تشيكن سنجل",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - قطعة فرايد تشكن - شيدر - مخلل - خس",
+      "price": 120,
+      "isAvailable": true,
+      "image": "/menu/chicken-sandwiches.jpg"
+    },
+    {
+      "id": "item-chicken-double",
+      "categoryId": "cat-chicken-sandwiches",
+      "name": "تشيكن دبل",
+      "description": "عيش بريوش جليزد بالزبدة - صوص نوفا السري - دبل قطع فرايد تشكن - شيدر - مخلل - خس",
+      "price": 150,
+      "isAvailable": true,
+      "image": "/menu/images-13.jpg"
+    },
+    {
+      "id": "item-chicken-wrap",
+      "categoryId": "cat-chicken-sandwiches",
+      "name": "تشيكن راب",
+      "description": "عيش تورتيلا - خس - صوص نوفا السري - قطعتين كريسبي - أمريكان تشيز - تركي مدخن - صوص الشيدر",
+      "price": 150,
+      "isAvailable": true,
+      "image": "/menu/images-15.jpg"
+    },
+    {
+      "id": "item-crispy-box",
+      "categoryId": "cat-boxes-meals",
+      "name": "نوفا كريسبي بوكس",
+      "description": "٣ قطع كريسبي ستريبس (فريش) - فرايز - علبة كولسلو - صوص نوفا السري - خيار مخلل - عيش",
+      "price": 220,
+      "isAvailable": true,
+      "image": "/menu/boxes-combo-meals.jpg"
+    },
+    {
+      "id": "item-mega-meal",
+      "categoryId": "cat-boxes-meals",
+      "name": "الوجبة الميجا",
+      "description": "٤ قطع كريسبي ستريبس (فريش) - فرايز كبير - علبة كولسلو - صوص نوفا السري - صوص إضافي - خيار مخلل - عيش",
+      "price": 260,
+      "isAvailable": true,
+      "image": "/menu/images-10.jpg"
+    },
+    {
+      "id": "item-loaded-fries",
+      "categoryId": "cat-loaded-fries",
+      "name": "لودد فرايز بيف وتشيكن",
+      "description": "فرايز محملة قطع اللحم والتشكن وصوصات خاصة",
+      "price": 90,
+      "isAvailable": true,
+      "image": "/menu/loaded-fries-sides.jpg"
+    },
+    {
+      "id": "item-fries",
+      "categoryId": "cat-extras-sides",
+      "name": "بطاطس",
+      "description": "بطاطس مقلية مقرمشة",
+      "price": 30,
+      "isAvailable": true,
+      "image": "/menu/images-4.jpg"
+    },
+    {
+      "id": "item-coleslaw",
+      "categoryId": "cat-extras-sides",
+      "name": "كولسلو",
+      "description": "سلطة كولسلو طازجة",
+      "price": 35,
+      "isAvailable": true,
+      "image": "/menu/coleslaw.jpg"
+    },
+    {
+      "id": "item-beef-bacon",
+      "categoryId": "cat-extras-sides",
+      "name": "بيف بيكون",
+      "description": "شرائح بيف بيكون",
+      "price": 40,
+      "isAvailable": true,
+      "image": "/menu/images-2.jpg"
+    },
+    {
+      "id": "item-mushroom",
+      "categoryId": "cat-extras-sides",
+      "name": "مشروم",
+      "description": "مشروم فريش",
+      "price": 40,
+      "isAvailable": true,
+      "image": "/menu/mushroom.jpg"
+    },
+    {
+      "id": "item-american-cheese",
+      "categoryId": "cat-extras-sides",
+      "name": "أمريكان تشيز",
+      "description": "شريحة جبنة أمريكان تشيز",
+      "price": 30,
+      "isAvailable": true,
+      "image": "/menu/images-3.jpg"
+    },
+    {
+      "id": "item-nova-sauce",
+      "categoryId": "cat-extras-sides",
+      "name": "صوص نوفا",
+      "description": "صوص نوفا الخاص",
+      "price": 25,
+      "isAvailable": true,
+      "image": "/menu/images-9.jpg"
+    },
+    {
+      "id": "item-cheddar-sauce",
+      "categoryId": "cat-extras-sides",
+      "name": "شيدر صوص",
+      "description": "صوص جبنة شيدر غني",
+      "price": 35,
+      "isAvailable": true,
+      "image": "/menu/images-17.jpg"
+    },
+    {
+      "id": "item-big-cola",
+      "categoryId": "cat-drinks",
+      "name": "بيج كولا",
+      "description": "مشروب  بيج كولا",
+      "price": 25,
+      "isAvailable": true,
+      "image": "/menu/beverages.jpg"
+    },
+    {
+      "id": "item-pepsi",
+      "categoryId": "cat-drinks",
+      "name": "بيبسي",
+      "description": "مشروب  بيبسي",
+      "price": 20,
+      "isAvailable": true,
+      "image": "/menu/beverages.jpg"
+    },
+    {
+      "id": "item-mxgrw9u3axw",
+      "categoryId": "cat-chicken-sandwiches",
+      "name": "دبل استربس",
+      "description": "عيش - فراخ - حضار- مخلل",
+      "price": 150,
+      "isAvailable": true,
+      "image": ""
+    }
+  ],
+  "builder": {
+    "bunName": "عيش بريوش جليزد بالزبدة",
+    "bunPrice": 40,
+    "layers": [
+      {
+        "id": "beef",
+        "name": "سماش برجر",
+        "note": "لحم بقري فريش بيتعمل سماش على الصاج السخن.",
+        "price": 35,
+        "isAvailable": true
+      },
+      {
+        "id": "chicken",
+        "name": "فرايد تشكن",
+        "note": "فراخ متتبلة ومقرمشة لآخر قطمة.",
+        "price": 35,
+        "isAvailable": true
+      },
+      {
+        "id": "cheese",
+        "name": "شيدر",
+        "note": "شريحة شيدر بتسيح على البرجر وهو سخن.",
+        "price": 15,
+        "isAvailable": true
+      },
+      {
+        "id": "bacon",
+        "name": "بيف بيكون",
+        "note": "شرائح بيف بيكون مدخنة ومقرمشة.",
+        "price": 40,
+        "isAvailable": true
+      },
+      {
+        "id": "lettuce",
+        "name": "خس",
+        "note": "خس فريش ومقرمش.",
+        "price": 5,
+        "isAvailable": true
+      },
+      {
+        "id": "tomato",
+        "name": "طماطم",
+        "note": "شرايح طماطم سميكة.",
+        "price": 5,
+        "isAvailable": true
+      },
+      {
+        "id": "onion",
+        "name": "بصل",
+        "note": "حلقات بصل أحمر فريش.",
+        "price": 5,
+        "isAvailable": true
+      },
+      {
+        "id": "pickles",
+        "name": "مخلل",
+        "note": "خيار مخلل مقرمش.",
+        "price": 5,
+        "isAvailable": true
+      },
+      {
+        "id": "egg",
+        "name": "بيض مقلي",
+        "note": "بيضة عيونها سليمة على الوش.",
+        "price": 15,
+        "isAvailable": true
+      },
+      {
+        "id": "sauce",
+        "name": "صوص نوفا",
+        "note": "صوص نوفا السري اللي بيفرق.",
+        "price": 25,
+        "isAvailable": true
+      }
+    ],
+    "sides": [
+      {
+        "id": "fries",
+        "name": "بطاطس",
+        "price": 30,
+        "isAvailable": true
+      }
+    ]
+  }
+}
