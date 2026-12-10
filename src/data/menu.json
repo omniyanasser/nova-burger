@@ -275,15 +275,6 @@
       "price": 20,
       "isAvailable": true,
       "image": "/menu/beverages.jpg"
-    },
-    {
-      "id": "item-mxgrw9u3axw",
-      "categoryId": "cat-chicken-sandwiches",
-      "name": "دبل استربس",
-      "description": "عيش - فراخ - حضار- مخلل",
-      "price": 150,
-      "isAvailable": true,
-      "image": ""
     }
   ],
   "builder": {
