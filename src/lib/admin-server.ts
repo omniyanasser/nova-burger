@@ -38,15 +38,24 @@ export function isAdminKey(candidate: unknown) {
 }
 
 /* ── which store are we using ── */
-const token = () => (process.env.GITHUB_TOKEN ?? "").trim();
-const repo = () => (process.env.GITHUB_REPO ?? "").trim();
-const branch = () => (process.env.GITHUB_BRANCH ?? "main").trim() || "main";
+/* Forgiving about how the values were pasted: quotes, spaces, full GitHub links, ".git". */
+const clean = (v?: string) => (v ?? "").trim().replace(/^["']|["']$/g, "").trim();
+const token = () => clean(process.env.GITHUB_TOKEN);
+const repo = () =>
+  clean(process.env.GITHUB_REPO)
+    .replace(/^(https?:\/\/)?(www\.)?github\.com\//i, "")
+    .replace(/\.git$/i, "")
+    .replace(/\/+$/, "");
+const branch = () => clean(process.env.GITHUB_BRANCH) || "main";
 export const isLocalMode = () => !token() && process.env.NODE_ENV === "development";
 
 function assertConfigured() {
   if (isLocalMode()) return;
-  if (!token() || !/^[\w.-]+\/[\w.-]+$/.test(repo()))
-    throw new AdminError(500, "إعدادات لوحة التحكم ناقصة على الاستضافة (GITHUB_TOKEN و GITHUB_REPO). كلّم المطوّر.");
+  const problems: string[] = [];
+  if (!token()) problems.push("GITHUB_TOKEN مش متحط");
+  if (!repo()) problems.push("GITHUB_REPO مش متحط");
+  else if (!/^[\w.-]+\/[\w.-]+$/.test(repo())) problems.push(`GITHUB_REPO شكله غلط («${repo()}») — لازم يبقى زي omniyanasser/nova-burger`);
+  if (problems.length) throw new AdminError(500, `إعدادات لوحة التحكم ناقصة على الاستضافة: ${problems.join("، ")}. بعد ما تصلّحها اعمل Redeploy.`);
 }
 
 /* ── which files the admin may write ── */
